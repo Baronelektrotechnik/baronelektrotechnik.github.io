@@ -92,7 +92,7 @@
       })
       .catch(function(){
         btn.disabled=false;btn.textContent='Bewerbung absenden';
-        status.innerHTML='Das Senden hat nicht geklappt. Bitte rufen Sie uns direkt an: <a href="tel:+496987001743">069 87 00 17 43-0</a>';
+        status.innerHTML='Das Senden hat nicht geklappt. Bitte rufen Sie uns direkt an: <a href="tel:+4969870017430">069 87 00 17 43-0</a>';
         status.hidden=false;
       });
   });
