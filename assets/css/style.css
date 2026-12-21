@@ -416,3 +416,11 @@ html{overflow-x:clip}
 .eng-band-imgs img:last-child{order:1;flex:0 1 30%;aspect-ratio:900/1282;object-fit:cover}
 .eng-band-txt .btn{margin-top:28px}
 @media(max-width:960px){.eng-band{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- Klimaanlagen: Wide-Bento-Card + Abstand ---------- */
+.b-wide{grid-column:span 6;flex-direction:row;min-height:280px}
+.b-wide .im{flex:1 1 55%;min-height:280px}
+.b-wide .tx{flex:0 0 45%;align-self:center;padding:36px 40px}
+.b-wide .tag{position:absolute;z-index:2;top:20px;left:20px;background:var(--leaf);color:var(--pine);font-weight:700;font-size:12.5px;padding:7px 14px;border-radius:999px}
+.klima-gap{margin-bottom:88px}
+@media(max-width:640px){.b-wide{flex-direction:column}.b-wide .im{min-height:200px}.b-wide .tx{padding:24px 26px 26px}}
